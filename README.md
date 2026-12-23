@@ -12,7 +12,7 @@ Software developer y análisis de datos. Desarrollo aplicaciones web, APIs y bas
 | Proyecto | Qué hace | Stack |
 |---|---|---|
 | [**Cabida**](https://github.com/dbolanos-s/sistema-citas-clinica) | Gestiona citas clínicas sin solapamientos | C#, ASP.NET Core, SQL Server, Angular, Docker |
-| **Careo** (en desarrollo) | Detecta errores en agentes telefónicos con IA y los repite como pruebas | Python, FastAPI, SQLite, JavaScript |
+| [**Careo**](https://github.com/dbolanos-s/careo) (en desarrollo) | Detecta errores en agentes telefónicos con IA y los repite como pruebas | Python, FastAPI, SQLite, JavaScript |
 | [**Asistente con fuentes**](https://github.com/dbolanos-s/asistente-atencion-rag) | Responde con la frase exacta del documento | FastAPI, PostgreSQL (pgvector), React, TypeScript |
 | **Gydeon** (en equipo) | Registra gastos por Telegram | n8n, JavaScript, Supabase |
 | [**Panel de SLA bancario**](https://github.com/dbolanos-s/panel-sla-bancario) | Anticipa casos que se van a atrasar, con datos simulados | Power BI, SQL Server, Python |
